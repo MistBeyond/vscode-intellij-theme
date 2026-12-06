@@ -1,13 +1,14 @@
 # Contributing
 
-Thanks for considering a contribution — bug reports, theme tweaks, and new
-color variants are all welcome.
+Thanks for considering a contribution — bug reports, color refinements, and
+Python syntax improvements are all welcome.
 
 ## Setup
 
 ```
-git clone https://github.com/kern0x1b/vscode-intellij-theme.git
+git clone https://github.com/MistBeyond/vscode-intellij-theme.git
 cd vscode-intellij-theme
+pnpm install
 code .
 ```
 
@@ -16,9 +17,14 @@ loaded, so you can preview color changes live.
 
 ## Making theme changes
 
-Theme definitions live under `themes/*.json`. After editing, reload the
-Extension Development Host window (`Cmd+R` / `Ctrl+R`) to see changes without
-restarting.
+The active theme definition is `themes/pycharm-islands-dark-theme.json`.
+After editing, reload the Extension Development Host window (`Cmd+R` / `Ctrl+R`)
+to see changes without restarting.
+
+## Packaging
+
+Run `pnpm package` to create a local VSIX for testing. Use `pnpm exec vsce ls`
+to inspect the files that will be included in the package.
 
 ## Pull requests
 
@@ -28,6 +34,6 @@ restarting.
 
 ## Reporting bugs
 
-Open a [GitHub issue](https://github.com/kern0x1b/vscode-intellij-theme/issues)
-with the language/file type affected, a screenshot, and which theme variant
-(Islands Dark, Islands Light, Islands Darcula, High Contrast).
+Open a [GitHub issue](https://github.com/MistBeyond/vscode-intellij-theme/issues)
+with the language/file type affected, a screenshot, and the active theme variant
+(Islands Dark).

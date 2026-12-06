@@ -9,3 +9,8 @@ vsc-extension-quickstart.md
 themes/
 !themes/pycharm-islands-dark-theme.json
 .github/
+images/
+icon.svg
+icon.ico
+pnpm-lock.yaml
+pnpm-workspace.yaml

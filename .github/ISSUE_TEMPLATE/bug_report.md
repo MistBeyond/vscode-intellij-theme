@@ -6,10 +6,10 @@ labels: bug
 ---
 
 **Language/file type affected**
-e.g. Java, Kotlin, JSON
+e.g. Python, JSON
 
 **Theme variant**
-Islands Dark / Islands Light / Islands Darcula / High Contrast
+Islands Dark
 
 **Screenshot**
 A screenshot showing the issue (attach or paste).

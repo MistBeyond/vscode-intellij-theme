@@ -1,8 +1,8 @@
 {
   "name": "vscode-pycharm-theme",
   "displayName": "PyCharm Islands Theme",
-  "description": "Dark and Light themes for Visual Studio Code inspired by PyCharm Islands.",
-  "version": "1.0.1",
+  "description": "A Python-focused dark theme for Visual Studio Code inspired by PyCharm Islands.",
+  "version": "1.0.2",
   "publisher": "MistBeyond",
   "author": {
     "name": "MistBeyond",
@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/kern0x1b/vscode-intellij-theme"
+    "url": "https://github.com/MistBeyond/vscode-intellij-theme"
   },
   "engines": {
     "vscode": "^1.85.0"
@@ -69,20 +69,6 @@
           "source.properties",
           "text.html.basic",
           "text.xml"
-        ]
-      },
-      {
-        "scopeName": "intellij.java.constructor.injection",
-        "path": "./grammars/intellij-java-constructor.injection.json",
-        "injectTo": [
-          "source.java"
-        ]
-      },
-      {
-        "scopeName": "intellij.java.generics.injection",
-        "path": "./grammars/intellij-java-generics.injection.json",
-        "injectTo": [
-          "source.java"
         ]
       }
     ]

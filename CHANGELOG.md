@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-07
+
+### Changed
+
+- Updated project metadata and contribution links for the independent PyCharm theme.
+- Excluded development assets and source icons from the extension package.
+
+### Removed
+
+- Removed unused legacy themes, screenshots, and Java-specific grammar injections.
+
 ## [1.0.1] - 2026-12-07
 
 ### Changed
