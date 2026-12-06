@@ -1,124 +1,90 @@
-# IntelliJ IDEA Islands Theme for VS Code
+# PyCharm Islands Theme
 
-[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/OleksandrHavrysh.vscode-intellij-theme?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=OleksandrHavrysh.vscode-intellij-theme)
+**English | [简体中文](README.zh-CN.md)**
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
 
-Dark and Light themes for Visual Studio Code inspired by IntelliJ IDEA Islands color scheme.
-
-## Screenshots
-
-All screenshots were taken with the Red Hat Java extension (`redhat.java`) fully loaded, so they show
-semantic highlighting (for example the italic `MAX_ITEMS` constant and the purple `repository` field) and the
-`0 references` code lens.
-
-### Islands Dark
-
-A modern dark theme with carefully selected colors for comfortable coding sessions.
-
-![Islands Dark Java](images/islands-dark_java.png)
-
-![Islands Dark XML](images/islands-dark_xml.png)
-
-### Islands Light
-
-A clean light theme with optimal contrast and readability.
-
-![Islands Light Java](images/islands-light_java.png)
-
-![Islands Light XML](images/islands-light_xml.png)
-
-### Islands Darcula
-
-The Islands UI with the Darcula editor color scheme.
-
-![Islands Darcula Java](images/islands-darcula_java.png)
-
-### High Contrast
-
-The IntelliJ IDEA High Contrast theme with the high contrast editor scheme.
-
-![High Contrast Java](images/high-contrast_java.png)
+A Python-focused dark theme for Visual Studio Code, inspired by the PyCharm
+Islands color scheme. This project is adapted from
+[IntelliJ IDEA Islands Theme](https://github.com/kern0x1b/vscode-intellij-theme)
+and adjusts the palette and syntax highlighting for Python development.
+Currently, only the Dark variant has been implemented.
 
 ## Features
 
-- Authentic IntelliJ IDEA Islands color palette
-- Optimized syntax highlighting for:
-  - Java, Kotlin, Groovy, Scala
-  - TypeScript, JavaScript, JSX/TSX
-  - Python, Go, Rust, C/C++, C#
-  - HTML, CSS, JSON, YAML, XML
-  - Markdown, SQL, Shell, and more
-- Consistent UI styling across all VS Code elements
-- Support for semantic highlighting
+- PyCharm-inspired editor and workbench colors
+- Python semantic highlighting for function and method declarations, classes,
+  parameters, properties, decorators, magic methods, `self`/`cls`, keywords,
+  and built-in constants
+- TextMate token colors as a fallback when semantic highlighting is unavailable
+- A consistent dark interface designed for extended Python coding sessions
 
 ## Installation
 
-### From VS Code Marketplace
+### From source
 
-1. Open Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-2. Search for `IntelliJ IDEA Islands Theme`
-3. Click **Install**
-4. Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
-5. Select `Preferences: Color Theme`
-6. Choose **Islands Dark**, **Islands Light**, **Islands Darcula** or **High Contrast** (the names IntelliJ IDEA 2026.3 uses)
-
-### Manual Installation
-
-1. Clone or download this repository
-2. Copy to VS Code extensions folder:
+1. Clone or download this repository.
+2. Copy the project into a new `mistbeyond.vscode-pycharm-theme` directory in
+   your VS Code extensions folder:
    - **Windows:** `%USERPROFILE%\.vscode\extensions`
    - **macOS:** `~/.vscode/extensions`
    - **Linux:** `~/.vscode/extensions`
-3. Restart VS Code
-4. Select the theme from Color Theme picker
+3. Restart VS Code.
+4. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and select
+   **Preferences: Color Theme**.
+5. Choose **Islands Dark**.
 
-## Recommended Settings
+For local development, you can also open the repository in VS Code and press
+`F5` to launch an Extension Development Host with the theme loaded.
 
-For the best experience, add these settings to your `settings.json`:
+## Recommended Python Setup
 
-```json
-{
-  "editor.fontFamily": "JetBrains Mono, Fira Code, monospace",
-  "editor.fontLigatures": true,
-  "editor.fontSize": 14,
-  "editor.lineHeight": 1.6,
-  "editor.semanticHighlighting.enabled": true
-}
-```
-
-### Red Hat Java
-
-The screenshots above were taken with these settings and the Red Hat Java extension (`redhat.java`):
+For the best Python highlighting experience, install the
+[Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+and [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance).
+Semantic highlighting should be enabled in `settings.json`. The following is
+my recommended setup for approximating PyCharm's editor appearance on Windows
+at 1080p resolution and 100% display scaling:
 
 ```json
 {
   "editor.semanticHighlighting.enabled": true,
-  "java.referencesCodeLens.enabled": true
+  "editor.fontSize": 13,
+  "editor.fontWeight": "300",
+  "editor.letterSpacing": 0.15,
+  "editor.lineHeight": 1.7,
+  "editor.fontLigatures": true,
+  "editor.fontFamily": "JetBrains Mono, Consolas, 'Courier New', monospace"
 }
 ```
 
-`java.referencesCodeLens.enabled` shows the `N references` line above declarations, like the usages hints in
-IntelliJ IDEA.
-
 ## Contributing
 
-Contributions, issues, and feature requests are welcome! See
-[CONTRIBUTING.md](CONTRIBUTING.md), or just
-[open an issue](https://github.com/kern0x1b/vscode-intellij-theme/issues).
+Bug reports, color refinements, and Python syntax improvements are welcome.
+Please [open an issue](https://github.com/MistBeyond/vscode-intellij-theme/issues)
+with a screenshot and a minimal Python code sample when reporting a
+highlighting problem.
 
-See [CHANGELOG.md](CHANGELOG.md) for release history.
+See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
-## Author
+## Author and Acknowledgements
 
-**kern0x1b**
+- **Adaptation and maintenance:** [MistBeyond](https://github.com/MistBeyond)
+- **Original author:** [kern0x1b](https://github.com/kern0x1b)
+- **Original project:**
+  [vscode-intellij-theme](https://github.com/kern0x1b/vscode-intellij-theme)
 
-- GitHub: [@kern0x1b](https://github.com/kern0x1b)
+The original project is licensed under the MIT License. Its copyright and
+license notices are preserved in [LICENSE.md](LICENSE.md). This derivative
+project is not affiliated with, or endorsed by, the original author.
 
 ## License
 
-[MIT](LICENSE.md)
+This project is open source under the [MIT License](LICENSE.md).
+The original copyright notice and the copyright notice for this adaptation are
+both included in the license file.
 
 ---
 
-**Not affiliated with JetBrains or IntelliJ IDEA.**
-All trademarks are property of their respective owners.
+**Not affiliated with JetBrains or PyCharm.**
+PyCharm and JetBrains are trademarks of their respective owners.

@@ -1,12 +1,12 @@
 {
-  "name": "vscode-intellij-theme",
-  "displayName": "IntelliJ IDEA Islands Theme",
-  "description": "Dark and Light themes for Visual Studio Code inspired by IntelliJ IDEA Islands.",
-  "version": "2.0.2",
-  "publisher": "OleksandrHavrysh",
+  "name": "vscode-pycharm-theme",
+  "displayName": "PyCharm Islands Theme",
+  "description": "Dark and Light themes for Visual Studio Code inspired by PyCharm Islands.",
+  "version": "1.0.0",
+  "publisher": "MistBeyond",
   "author": {
-    "name": "kern0x1b",
-    "email": "kesha1511@gmail.com"
+    "name": "MistBeyond",
+    "email": "real@mistbeyond.com"
   },
   "repository": {
     "type": "git",
@@ -15,45 +15,27 @@
   "engines": {
     "vscode": "^1.85.0"
   },
+  "scripts": {
+    "package": "vsce package --no-dependencies"
+  },
   "categories": [
     "Themes"
   ],
   "keywords": [
     "theme",
-    "intellij",
-    "idea",
+    "pycharm",
     "dark",
-    "light",
-    "java",
-    "kotlin",
+    "python",
     "color"
   ],
   "icon": "icon.png",
   "contributes": {
     "themes": [
       {
-        "id": "IntelliJ IDEA Islands Dark",
+        "id": "PyCharm Islands Dark",
         "label": "Islands Dark",
         "uiTheme": "vs-dark",
-        "path": "./themes/intellij-islands-dark-theme.json"
-      },
-      {
-        "id": "IntelliJ IDEA Islands Light",
-        "label": "Islands Light",
-        "uiTheme": "vs",
-        "path": "./themes/intellij-islands-light-theme.json"
-      },
-      {
-        "id": "IntelliJ IDEA Islands Darcula",
-        "label": "Islands Darcula",
-        "uiTheme": "vs-dark",
-        "path": "./themes/intellij-islands-darcula-theme.json"
-      },
-      {
-        "id": "IntelliJ IDEA Islands High Contrast",
-        "label": "High Contrast",
-        "uiTheme": "hc-black",
-        "path": "./themes/intellij-islands-high-contrast-theme.json"
+        "path": "./themes/pycharm-islands-dark-theme.json"
       }
     ],
     "grammars": [
@@ -106,8 +88,11 @@
     ]
   },
   "bugs": {
-    "url": "https://github.com/kern0x1b/vscode-intellij-theme/issues"
+    "url": "https://github.com/MistBeyond/vscode-intellij-theme/issues"
   },
-  "homepage": "https://github.com/kern0x1b/vscode-intellij-theme#readme",
-  "license": "MIT"
+  "homepage": "https://github.com/MistBeyond/vscode-intellij-theme#readme",
+  "license": "MIT",
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
+  }
 }
