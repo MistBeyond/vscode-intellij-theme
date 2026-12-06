@@ -44,11 +44,13 @@ For the best Python highlighting experience, install the
 and [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance).
 Semantic highlighting should be enabled in `settings.json`. The following is
 my recommended setup for approximating PyCharm's editor appearance on Windows
-at 1080p resolution and 100% display scaling:
+at 1080p resolution and 100% display scaling. It also disables VS Code's
+rainbow bracket-pair colorization for a closer PyCharm-like appearance:
 
 ```json
 {
   "editor.semanticHighlighting.enabled": true,
+  "editor.bracketPairColorization.enabled": false,
   "editor.fontSize": 13,
   "editor.fontWeight": "300",
   "editor.letterSpacing": 0.15,

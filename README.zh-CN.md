@@ -42,11 +42,13 @@ Islands。本项目基于
 [Python 扩展](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 和 [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)，
 并在 `settings.json` 中启用语义高亮。以下是我在 Windows 1080p 分辨率、
-100% 缩放环境下，为模仿 PyCharm 编辑器效果而推荐的一套不错的设置：
+100% 缩放环境下，为模仿 PyCharm 编辑器效果而推荐的一套不错的设置。
+为更接近 PyCharm 的显示效果，其中也关闭了 VS Code 的彩虹括号配色：
 
 ```json
 {
   "editor.semanticHighlighting.enabled": true,
+  "editor.bracketPairColorization.enabled": false,
   "editor.fontSize": 13,
   "editor.fontWeight": "300",
   "editor.letterSpacing": 0.15,

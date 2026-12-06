@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-07
+
+### Changed
+
+- Removed fixed bracket-pair foreground colors from the theme, allowing VS Code
+  to use its own bracket colorization.
+- Recommended disabling `editor.bracketPairColorization.enabled` for a closer
+  PyCharm-like appearance.
+
 ## [1.0.0] - 2026-12-07
 
 This is the first independent release of the PyCharm Islands Theme derivative.
