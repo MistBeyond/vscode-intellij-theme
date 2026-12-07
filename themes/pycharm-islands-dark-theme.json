@@ -3927,8 +3927,6 @@
     "editorBracketPairGuide.activeBackground6": "#00000000",
     "settings.headerBorder": "#26282C",
     "settings.sashBorder": "#26282C",
-    "list.warningForeground": "#D1D3D9",
-    "list.errorForeground": "#D1D3D9",
     "editorUnnecessaryCode.opacity": "#0000008A"
   }
 }
